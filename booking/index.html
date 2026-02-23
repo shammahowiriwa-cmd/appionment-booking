@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Booking Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medical Appointment Booking</h1>
+        <nav>
+            <a href="#doctor">Doctor Booking</a>
+            <a href="#nurse">Nurse Booking</a>
+            <a href="#drug">Drug Purchase</a>
+            <a href="checkout.html">Checkout</a>
+        </nav>
+    </header>
+
+    <section id="doctor" class="booking-section">
+        <h2>Book a Doctor Appointment</h2>
+        <img src="asset/doctor.jpg" alt="Doctor" class="service-image">
+        <form class="booking-form">
+            <label for="doctor-name">Doctor Name:</label>
+            <input type="text" id="doctor-name" placeholder="Enter doctor's name" required>
+
+            <label for="doctor-date">Preferred Date:</label>
+            <input type="date" id="doctor-date" required>
+
+            <label for="doctor-time">Preferred Time:</label>
+            <input type="time" id="doctor-time" required>
+
+            <button type="submit">Book Appointment</button>
+        </form>
+    </section>
+
+    <section id="nurse" class="booking-section">
+        <h2>Book a Nurse Visit</h2>
+        <img src="asset/Smiling Black woman in light blue scrubs with stethoscope arms crossed isolate Nurse medical heal___.jpg" alt="Nurse" class="service-image">
+        <form class="booking-form">
+            <label for="nurse-service">Service Type:</label>
+            <select id="nurse-service" required>
+                <option value="">Select Service</option>
+                <option value="checkup">Routine Checkup</option>
+                <option value="injection">Injection</option>
+                <option value="wound-care">Wound Care</option>
+            </select>
+
+            <label for="nurse-date">Preferred Date:</label>
+            <input type="date" id="nurse-date" required>
+
+            <label for="nurse-time">Preferred Time:</label>
+            <input type="time" id="nurse-time" required>
+
+            <button type="submit">Book Visit</button>
+        </form>
+    </section>
+
+    <section id="drug" class="booking-section">
+        <h2>Drug Purchase</h2>
+        <img src="asset/Warning_ Do Not Mix These Supplements_ Even the….jpg" alt="Drug Warning" class="service-image">
+        <div class="drug-list">
+            <div class="drug-item">
+                <h3>Paracetamol</h3>
+                <p>Price: $5.00</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="drug-item">
+                <h3>Ibuprofen</h3>
+                <p>Price: $7.00</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="drug-item">
+                <h3>Vitamin C</h3>
+                <p>Price: $10.00</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+        <a href="checkout.html" class="checkout-link">Proceed to Checkout</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Medical Booking Site. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
